@@ -30,11 +30,10 @@
 
 .spinner-inside {
     position: absolute;
-    left: 50%;
-    top: 50%;
+    inset: 0;
+    margin: auto;
     width: calc(var(--spinner-size) / 3);
     height: calc(var(--spinner-size) / 3);
-    transform: translate(-50%, -50%);
 }
 
 .line-inside-left,
